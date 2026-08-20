@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    
+        <title>Blog</title>
+        <style>
+            header{
+                background-color: #091C30;
+                color:#FFFFFF;
+                text-align: center;
+                max-width: 800px;
+                margin: 0 auto;
+                border: 5px solid #ffffff;
+            }
+            img {
+                width: 80px;
+                height: 80px;
+            }      
+            main {
+                background-color: #FFFFFF;
+                color: #091C30;
+             }
+             .artigo-autor {
+                  front-weight: bold;
+
+             }
+        </style>
+    </head>
+    <body>
+        <header>
+         <h1>Meu blog tech</h1>
+         <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+        </header>
+        <main>
+        <article>
+            <img src="imagem-blog-tech.png" alt="No centro, há o desenho de um drone multirotor integrado a um formato hexagonal. Bem no meio do drone, há um pequeno globo terrestre (representando redes ou a internet) com a silhueta de uma mão apontando ou tocando nele.">
+            <div>
+                <h2>Meu primeiro post</h2>
+                <p>Por: Nicolas Barbosa</p>
+                <p>Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de programação e curiosidades da área de tecnologia.</p>
+                <p>A primeira pessoa programadora da história foi uma mulher
+                   Muito antes dos computadores modernos existirem, Ada Lovelace escreveu o primeiro algoritmo da história no século XIX. Ela trabalhou junto com Charles Babbage na sua "Máquina Analítica" (um computador mecânico conceitual). Ada percebeu que a máquina poderia fazer muito mais do que apenas cálculos matemáticos, conseguindo processar qualquer tipo de conteúdo, como música e gráficos, desde que recebesse as instruções corretas
+                </p>
+            </div>
+        </article>
+         <button>❤️<span>0</span></button>
+         <button>👍<span>0</span></button>
+        </main>
+</body> 
+<script>
+    const botão = document.querySelector("button");
+
+     botoes.forEach(function(botão) {
+        botão.addEventListener("click", botãoClicado)
+     
+
+         function botãoClicado(){
+         console.log("fui clicado");
+         let texto = botão.querySelector("span");
+         texto.textContent++;
+        } 
+    }
+)
+
+</script>
+</html>
